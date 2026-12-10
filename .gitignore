@@ -1,0 +1,6 @@
+out/
+stage_cache/
+__pycache__/
+build/
+*.png
+!episodes/**/*.png

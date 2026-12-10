@@ -1,0 +1,1445 @@
+{
+ "words": [
+  {
+   "w": "it",
+   "raw": "It",
+   "t": 0.0,
+   "f": 0,
+   "span": 0
+  },
+  {
+   "w": "starts",
+   "raw": "starts",
+   "t": 0.203,
+   "f": 6,
+   "span": 0
+  },
+  {
+   "w": "as",
+   "raw": "as",
+   "t": 0.631,
+   "f": 19,
+   "span": 0
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 0.835,
+   "f": 25,
+   "span": 0
+  },
+  {
+   "w": "black",
+   "raw": "black",
+   "t": 0.981,
+   "f": 29,
+   "span": 0
+  },
+  {
+   "w": "powder",
+   "raw": "powder:",
+   "t": 1.354,
+   "f": 41,
+   "span": 0
+  },
+  {
+   "w": "graphite",
+   "raw": "graphite,",
+   "t": 1.782,
+   "f": 53,
+   "span": 0
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 2.323,
+   "f": 70,
+   "span": 0
+  },
+  {
+   "w": "soft",
+   "raw": "soft",
+   "t": 2.583,
+   "f": 77,
+   "span": 0
+  },
+  {
+   "w": "carbon",
+   "raw": "carbon",
+   "t": 2.898,
+   "f": 87,
+   "span": 0
+  },
+  {
+   "w": "everyone",
+   "raw": "everyone",
+   "t": 3.327,
+   "f": 100,
+   "span": 0
+  },
+  {
+   "w": "still",
+   "raw": "still",
+   "t": 3.869,
+   "f": 116,
+   "span": 0
+  },
+  {
+   "w": "calls",
+   "raw": "calls",
+   "t": 4.24,
+   "f": 127,
+   "span": 0
+  },
+  {
+   "w": "lead",
+   "raw": "lead.",
+   "t": 4.612,
+   "f": 138,
+   "span": 0
+  },
+  {
+   "w": "workers",
+   "raw": "Workers",
+   "t": 5.089,
+   "f": 153,
+   "span": 1
+  },
+  {
+   "w": "mix",
+   "raw": "mix",
+   "t": 5.529,
+   "f": 166,
+   "span": 1
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 5.763,
+   "f": 173,
+   "span": 1
+  },
+  {
+   "w": "with",
+   "raw": "with",
+   "t": 5.947,
+   "f": 178,
+   "span": 1
+  },
+  {
+   "w": "clay",
+   "raw": "clay",
+   "t": 6.233,
+   "f": 187,
+   "span": 1
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 6.52,
+   "f": 196,
+   "span": 1
+  },
+  {
+   "w": "water",
+   "raw": "water,",
+   "t": 6.754,
+   "f": 203,
+   "span": 1
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 7.091,
+   "f": 213,
+   "span": 1
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 7.326,
+   "f": 220,
+   "span": 1
+  },
+  {
+   "w": "clay",
+   "raw": "clay",
+   "t": 7.562,
+   "f": 227,
+   "span": 1
+  },
+  {
+   "w": "decides",
+   "raw": "decides",
+   "t": 7.847,
+   "f": 235,
+   "span": 1
+  },
+  {
+   "w": "how",
+   "raw": "how",
+   "t": 8.287,
+   "f": 249,
+   "span": 1
+  },
+  {
+   "w": "hard",
+   "raw": "hard",
+   "t": 8.521,
+   "f": 256,
+   "span": 1
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 8.807,
+   "f": 264,
+   "span": 1
+  },
+  {
+   "w": "pencil",
+   "raw": "pencil",
+   "t": 9.042,
+   "f": 271,
+   "span": 1
+  },
+  {
+   "w": "will",
+   "raw": "will",
+   "t": 9.43,
+   "f": 283,
+   "span": 1
+  },
+  {
+   "w": "write",
+   "raw": "write.",
+   "t": 9.716,
+   "f": 291,
+   "span": 1
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 10.214,
+   "f": 306,
+   "span": 2
+  },
+  {
+   "w": "paste",
+   "raw": "paste",
+   "t": 10.465,
+   "f": 314,
+   "span": 2
+  },
+  {
+   "w": "squeezes",
+   "raw": "squeezes",
+   "t": 10.825,
+   "f": 325,
+   "span": 2
+  },
+  {
+   "w": "out",
+   "raw": "out",
+   "t": 11.349,
+   "f": 340,
+   "span": 2
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 11.6,
+   "f": 348,
+   "span": 2
+  },
+  {
+   "w": "long",
+   "raw": "long",
+   "t": 11.796,
+   "f": 354,
+   "span": 2
+  },
+  {
+   "w": "thin",
+   "raw": "thin",
+   "t": 12.102,
+   "f": 363,
+   "span": 2
+  },
+  {
+   "w": "strands",
+   "raw": "strands,",
+   "t": 12.407,
+   "f": 372,
+   "span": 2
+  },
+  {
+   "w": "like",
+   "raw": "like",
+   "t": 12.877,
+   "f": 386,
+   "span": 2
+  },
+  {
+   "w": "spaghetti",
+   "raw": "spaghetti,",
+   "t": 13.182,
+   "f": 395,
+   "span": 2
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 13.76,
+   "f": 413,
+   "span": 2
+  },
+  {
+   "w": "gets",
+   "raw": "gets",
+   "t": 14.011,
+   "f": 420,
+   "span": 2
+  },
+  {
+   "w": "cut",
+   "raw": "cut",
+   "t": 14.317,
+   "f": 430,
+   "span": 2
+  },
+  {
+   "w": "to",
+   "raw": "to",
+   "t": 14.568,
+   "f": 437,
+   "span": 2
+  },
+  {
+   "w": "length",
+   "raw": "length.",
+   "t": 14.764,
+   "f": 443,
+   "span": 2
+  },
+  {
+   "w": "then",
+   "raw": "Then",
+   "t": 15.339,
+   "f": 460,
+   "span": 3
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 15.612,
+   "f": 468,
+   "span": 3
+  },
+  {
+   "w": "strands",
+   "raw": "strands",
+   "t": 15.835,
+   "f": 475,
+   "span": 3
+  },
+  {
+   "w": "bake",
+   "raw": "bake",
+   "t": 16.253,
+   "f": 488,
+   "span": 3
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 16.524,
+   "f": 496,
+   "span": 3
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 16.699,
+   "f": 501,
+   "span": 3
+  },
+  {
+   "w": "kiln",
+   "raw": "kiln",
+   "t": 16.825,
+   "f": 505,
+   "span": 3
+  },
+  {
+   "w": "at",
+   "raw": "at",
+   "t": 17.097,
+   "f": 513,
+   "span": 3
+  },
+  {
+   "w": "over",
+   "raw": "over",
+   "t": 17.272,
+   "f": 518,
+   "span": 3
+  },
+  {
+   "w": "eighteen",
+   "raw": "eighteen",
+   "t": 17.544,
+   "f": 526,
+   "span": 3
+  },
+  {
+   "w": "hundred",
+   "raw": "hundred",
+   "t": 18.011,
+   "f": 540,
+   "span": 3
+  },
+  {
+   "w": "degrees",
+   "raw": "degrees",
+   "t": 18.428,
+   "f": 553,
+   "span": 3
+  },
+  {
+   "w": "until",
+   "raw": "until",
+   "t": 18.846,
+   "f": 565,
+   "span": 3
+  },
+  {
+   "w": "they",
+   "raw": "they",
+   "t": 19.166,
+   "f": 575,
+   "span": 3
+  },
+  {
+   "w": "turn",
+   "raw": "turn",
+   "t": 19.438,
+   "f": 583,
+   "span": 3
+  },
+  {
+   "w": "hard",
+   "raw": "hard.",
+   "t": 19.71,
+   "f": 591,
+   "span": 3
+  },
+  {
+   "w": "a",
+   "raw": "A",
+   "t": 20.143,
+   "f": 604,
+   "span": 4
+  },
+  {
+   "w": "soak",
+   "raw": "soak",
+   "t": 20.274,
+   "f": 608,
+   "span": 4
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 20.557,
+   "f": 617,
+   "span": 4
+  },
+  {
+   "w": "hot",
+   "raw": "hot",
+   "t": 20.739,
+   "f": 622,
+   "span": 4
+  },
+  {
+   "w": "oil",
+   "raw": "oil",
+   "t": 20.972,
+   "f": 629,
+   "span": 4
+  },
+  {
+   "w": "is",
+   "raw": "is",
+   "t": 21.204,
+   "f": 636,
+   "span": 4
+  },
+  {
+   "w": "what",
+   "raw": "what",
+   "t": 21.387,
+   "f": 642,
+   "span": 4
+  },
+  {
+   "w": "makes",
+   "raw": "makes",
+   "t": 21.67,
+   "f": 650,
+   "span": 4
+  },
+  {
+   "w": "them",
+   "raw": "them",
+   "t": 22.004,
+   "f": 660,
+   "span": 4
+  },
+  {
+   "w": "glide",
+   "raw": "glide",
+   "t": 22.287,
+   "f": 669,
+   "span": 4
+  },
+  {
+   "w": "instead",
+   "raw": "instead",
+   "t": 22.62,
+   "f": 679,
+   "span": 4
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 23.054,
+   "f": 692,
+   "span": 4
+  },
+  {
+   "w": "scratch",
+   "raw": "scratch",
+   "t": 23.237,
+   "f": 697,
+   "span": 4
+  },
+  {
+   "w": "across",
+   "raw": "across",
+   "t": 23.671,
+   "f": 710,
+   "span": 4
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 24.055,
+   "f": 722,
+   "span": 4
+  },
+  {
+   "w": "page",
+   "raw": "page.",
+   "t": 24.288,
+   "f": 729,
+   "span": 4
+  },
+  {
+   "w": "meanwhile",
+   "raw": "Meanwhile,",
+   "t": 24.732,
+   "f": 742,
+   "span": 5
+  },
+  {
+   "w": "incense",
+   "raw": "incense",
+   "t": 25.331,
+   "f": 760,
+   "span": 5
+  },
+  {
+   "w": "cedar",
+   "raw": "cedar",
+   "t": 25.818,
+   "f": 775,
+   "span": 5
+  },
+  {
+   "w": "is",
+   "raw": "is",
+   "t": 26.19,
+   "f": 786,
+   "span": 5
+  },
+  {
+   "w": "sliced",
+   "raw": "sliced",
+   "t": 26.394,
+   "f": 792,
+   "span": 5
+  },
+  {
+   "w": "into",
+   "raw": "into",
+   "t": 26.824,
+   "f": 805,
+   "span": 5
+  },
+  {
+   "w": "thin",
+   "raw": "thin",
+   "t": 27.14,
+   "f": 814,
+   "span": 5
+  },
+  {
+   "w": "slats",
+   "raw": "slats,",
+   "t": 27.457,
+   "f": 824,
+   "span": 5
+  },
+  {
+   "w": "each",
+   "raw": "each",
+   "t": 27.83,
+   "f": 835,
+   "span": 5
+  },
+  {
+   "w": "carved",
+   "raw": "carved",
+   "t": 28.146,
+   "f": 844,
+   "span": 5
+  },
+  {
+   "w": "with",
+   "raw": "with",
+   "t": 28.576,
+   "f": 857,
+   "span": 5
+  },
+  {
+   "w": "ten",
+   "raw": "ten",
+   "t": 28.893,
+   "f": 867,
+   "span": 5
+  },
+  {
+   "w": "shallow",
+   "raw": "shallow",
+   "t": 29.153,
+   "f": 875,
+   "span": 5
+  },
+  {
+   "w": "grooves",
+   "raw": "grooves.",
+   "t": 29.639,
+   "f": 889,
+   "span": 5
+  },
+  {
+   "w": "one",
+   "raw": "One",
+   "t": 30.286,
+   "f": 909,
+   "span": 6
+  },
+  {
+   "w": "baked",
+   "raw": "baked",
+   "t": 30.538,
+   "f": 916,
+   "span": 6
+  },
+  {
+   "w": "core",
+   "raw": "core",
+   "t": 30.9,
+   "f": 927,
+   "span": 6
+  },
+  {
+   "w": "is",
+   "raw": "is",
+   "t": 31.207,
+   "f": 936,
+   "span": 6
+  },
+  {
+   "w": "laid",
+   "raw": "laid",
+   "t": 31.404,
+   "f": 942,
+   "span": 6
+  },
+  {
+   "w": "into",
+   "raw": "into",
+   "t": 31.712,
+   "f": 951,
+   "span": 6
+  },
+  {
+   "w": "every",
+   "raw": "every",
+   "t": 32.019,
+   "f": 961,
+   "span": 6
+  },
+  {
+   "w": "groove",
+   "raw": "groove,",
+   "t": 32.381,
+   "f": 971,
+   "span": 6
+  },
+  {
+   "w": "ten",
+   "raw": "ten",
+   "t": 32.798,
+   "f": 984,
+   "span": 6
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 33.05,
+   "f": 991,
+   "span": 6
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 33.248,
+   "f": 997,
+   "span": 6
+  },
+  {
+   "w": "row",
+   "raw": "row.",
+   "t": 33.39,
+   "f": 1002,
+   "span": 6
+  },
+  {
+   "w": "glue",
+   "raw": "Glue,",
+   "t": 33.804,
+   "f": 1014,
+   "span": 7
+  },
+  {
+   "w": "then",
+   "raw": "then",
+   "t": 34.142,
+   "f": 1024,
+   "span": 7
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 34.481,
+   "f": 1034,
+   "span": 7
+  },
+  {
+   "w": "second",
+   "raw": "second",
+   "t": 34.638,
+   "f": 1039,
+   "span": 7
+  },
+  {
+   "w": "slat",
+   "raw": "slat",
+   "t": 35.098,
+   "f": 1053,
+   "span": 7
+  },
+  {
+   "w": "on",
+   "raw": "on",
+   "t": 35.437,
+   "f": 1063,
+   "span": 7
+  },
+  {
+   "w": "top",
+   "raw": "top:",
+   "t": 35.654,
+   "f": 1070,
+   "span": 7
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 35.933,
+   "f": 1078,
+   "span": 7
+  },
+  {
+   "w": "pencil",
+   "raw": "pencil",
+   "t": 36.212,
+   "f": 1086,
+   "span": 7
+  },
+  {
+   "w": "is",
+   "raw": "is",
+   "t": 36.671,
+   "f": 1100,
+   "span": 7
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 36.889,
+   "f": 1107,
+   "span": 7
+  },
+  {
+   "w": "sandwich",
+   "raw": "sandwich,",
+   "t": 37.046,
+   "f": 1111,
+   "span": 7
+  },
+  {
+   "w": "not",
+   "raw": "not",
+   "t": 37.627,
+   "f": 1129,
+   "span": 7
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 37.905,
+   "f": 1137,
+   "span": 7
+  },
+  {
+   "w": "drilled",
+   "raw": "drilled",
+   "t": 38.062,
+   "f": 1142,
+   "span": 7
+  },
+  {
+   "w": "stick",
+   "raw": "stick.",
+   "t": 38.583,
+   "f": 1157,
+   "span": 7
+  },
+  {
+   "w": "saws",
+   "raw": "Saws",
+   "t": 39.143,
+   "f": 1174,
+   "span": 8
+  },
+  {
+   "w": "slice",
+   "raw": "slice",
+   "t": 39.446,
+   "f": 1183,
+   "span": 8
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 39.804,
+   "f": 1194,
+   "span": 8
+  },
+  {
+   "w": "sandwich",
+   "raw": "sandwich",
+   "t": 40.053,
+   "f": 1202,
+   "span": 8
+  },
+  {
+   "w": "apart",
+   "raw": "apart",
+   "t": 40.572,
+   "f": 1217,
+   "span": 8
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 40.929,
+   "f": 1228,
+   "span": 8
+  },
+  {
+   "w": "mill",
+   "raw": "mill",
+   "t": 41.179,
+   "f": 1235,
+   "span": 8
+  },
+  {
+   "w": "each",
+   "raw": "each",
+   "t": 41.481,
+   "f": 1244,
+   "span": 8
+  },
+  {
+   "w": "piece",
+   "raw": "piece",
+   "t": 41.785,
+   "f": 1254,
+   "span": 8
+  },
+  {
+   "w": "into",
+   "raw": "into",
+   "t": 42.142,
+   "f": 1264,
+   "span": 8
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 42.446,
+   "f": 1273,
+   "span": 8
+  },
+  {
+   "w": "sixsided",
+   "raw": "six-sided",
+   "t": 42.586,
+   "f": 1278,
+   "span": 8
+  },
+  {
+   "w": "pencil",
+   "raw": "pencil.",
+   "t": 43.16,
+   "f": 1295,
+   "span": 8
+  },
+  {
+   "w": "every",
+   "raw": "Every",
+   "t": 43.732,
+   "f": 1312,
+   "span": 9
+  },
+  {
+   "w": "pencil",
+   "raw": "pencil",
+   "t": 44.063,
+   "f": 1322,
+   "span": 9
+  },
+  {
+   "w": "rolls",
+   "raw": "rolls",
+   "t": 44.445,
+   "f": 1333,
+   "span": 9
+  },
+  {
+   "w": "through",
+   "raw": "through",
+   "t": 44.776,
+   "f": 1343,
+   "span": 9
+  },
+  {
+   "w": "coat",
+   "raw": "coat",
+   "t": 45.208,
+   "f": 1356,
+   "span": 9
+  },
+  {
+   "w": "after",
+   "raw": "after",
+   "t": 45.489,
+   "f": 1365,
+   "span": 9
+  },
+  {
+   "w": "coat",
+   "raw": "coat",
+   "t": 45.821,
+   "f": 1375,
+   "span": 9
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 46.102,
+   "f": 1383,
+   "span": 9
+  },
+  {
+   "w": "paint",
+   "raw": "paint,",
+   "t": 46.282,
+   "f": 1388,
+   "span": 9
+  },
+  {
+   "w": "six",
+   "raw": "six",
+   "t": 46.613,
+   "f": 1398,
+   "span": 9
+  },
+  {
+   "w": "or",
+   "raw": "or",
+   "t": 46.845,
+   "f": 1405,
+   "span": 9
+  },
+  {
+   "w": "seven",
+   "raw": "seven",
+   "t": 47.025,
+   "f": 1411,
+   "span": 9
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 47.356,
+   "f": 1421,
+   "span": 9
+  },
+  {
+   "w": "all",
+   "raw": "all.",
+   "t": 47.537,
+   "f": 1426,
+   "span": 9
+  },
+  {
+   "w": "a",
+   "raw": "A",
+   "t": 47.929,
+   "f": 1438,
+   "span": 10
+  },
+  {
+   "w": "metal",
+   "raw": "metal",
+   "t": 48.071,
+   "f": 1442,
+   "span": 10
+  },
+  {
+   "w": "band",
+   "raw": "band",
+   "t": 48.431,
+   "f": 1453,
+   "span": 10
+  },
+  {
+   "w": "called",
+   "raw": "called",
+   "t": 48.737,
+   "f": 1462,
+   "span": 10
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 49.153,
+   "f": 1475,
+   "span": 10
+  },
+  {
+   "w": "ferrule",
+   "raw": "ferrule",
+   "t": 49.295,
+   "f": 1479,
+   "span": 10
+  },
+  {
+   "w": "crimps",
+   "raw": "crimps",
+   "t": 49.764,
+   "f": 1493,
+   "span": 10
+  },
+  {
+   "w": "onto",
+   "raw": "onto",
+   "t": 50.179,
+   "f": 1505,
+   "span": 10
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 50.486,
+   "f": 1515,
+   "span": 10
+  },
+  {
+   "w": "end",
+   "raw": "end,",
+   "t": 50.737,
+   "f": 1522,
+   "span": 10
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 50.987,
+   "f": 1530,
+   "span": 10
+  },
+  {
+   "w": "an",
+   "raw": "an",
+   "t": 51.239,
+   "f": 1537,
+   "span": 10
+  },
+  {
+   "w": "eraser",
+   "raw": "eraser",
+   "t": 51.436,
+   "f": 1543,
+   "span": 10
+  },
+  {
+   "w": "plugs",
+   "raw": "plugs",
+   "t": 51.851,
+   "f": 1556,
+   "span": 10
+  },
+  {
+   "w": "into",
+   "raw": "into",
+   "t": 52.212,
+   "f": 1566,
+   "span": 10
+  },
+  {
+   "w": "it",
+   "raw": "it.",
+   "t": 52.518,
+   "f": 1576,
+   "span": 10
+  },
+  {
+   "w": "thats",
+   "raw": "That's",
+   "t": 52.875,
+   "f": 1586,
+   "span": 11
+  },
+  {
+   "w": "how",
+   "raw": "how",
+   "t": 53.254,
+   "f": 1598,
+   "span": 11
+  },
+  {
+   "w": "powder",
+   "raw": "powder",
+   "t": 53.482,
+   "f": 1604,
+   "span": 11
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 53.861,
+   "f": 1616,
+   "span": 11
+  },
+  {
+   "w": "wood",
+   "raw": "wood",
+   "t": 54.089,
+   "f": 1623,
+   "span": 11
+  },
+  {
+   "w": "become",
+   "raw": "become",
+   "t": 54.368,
+   "f": 1631,
+   "span": 11
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 54.746,
+   "f": 1642,
+   "span": 11
+  },
+  {
+   "w": "most",
+   "raw": "most",
+   "t": 54.975,
+   "f": 1649,
+   "span": 11
+  },
+  {
+   "w": "familiar",
+   "raw": "familiar",
+   "t": 55.254,
+   "f": 1658,
+   "span": 11
+  },
+  {
+   "w": "tool",
+   "raw": "tool",
+   "t": 55.731,
+   "f": 1672,
+   "span": 11
+  },
+  {
+   "w": "on",
+   "raw": "on",
+   "t": 56.01,
+   "f": 1680,
+   "span": 11
+  },
+  {
+   "w": "earth",
+   "raw": "Earth.",
+   "t": 56.189,
+   "f": 1686,
+   "span": 11
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 56.679,
+   "f": 1700,
+   "span": 12
+  },
+  {
+   "w": "eighteen",
+   "raw": "eighteen",
+   "t": 56.865,
+   "f": 1706,
+   "span": 12
+  },
+  {
+   "w": "fiftyeight",
+   "raw": "fifty-eight,",
+   "t": 57.363,
+   "f": 1721,
+   "span": 12
+  },
+  {
+   "w": "hyman",
+   "raw": "Hyman",
+   "t": 58.018,
+   "f": 1741,
+   "span": 12
+  },
+  {
+   "w": "lipman",
+   "raw": "Lipman",
+   "t": 58.361,
+   "f": 1751,
+   "span": 12
+  },
+  {
+   "w": "patented",
+   "raw": "patented",
+   "t": 58.755,
+   "f": 1763,
+   "span": 12
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 59.254,
+   "f": 1778,
+   "span": 12
+  },
+  {
+   "w": "eraser",
+   "raw": "eraser",
+   "t": 59.492,
+   "f": 1785,
+   "span": 12
+  },
+  {
+   "w": "tip",
+   "raw": "tip,",
+   "t": 59.887,
+   "f": 1797,
+   "span": 12
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 60.126,
+   "f": 1804,
+   "span": 12
+  },
+  {
+   "w": "later",
+   "raw": "later",
+   "t": 60.364,
+   "f": 1811,
+   "span": 12
+  },
+  {
+   "w": "sold",
+   "raw": "sold",
+   "t": 60.707,
+   "f": 1821,
+   "span": 12
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 60.998,
+   "f": 1830,
+   "span": 12
+  },
+  {
+   "w": "patent",
+   "raw": "patent",
+   "t": 61.237,
+   "f": 1837,
+   "span": 12
+  },
+  {
+   "w": "for",
+   "raw": "for",
+   "t": 61.631,
+   "f": 1849,
+   "span": 12
+  },
+  {
+   "w": "one",
+   "raw": "one",
+   "t": 61.87,
+   "f": 1856,
+   "span": 12
+  },
+  {
+   "w": "hundred",
+   "raw": "hundred",
+   "t": 62.109,
+   "f": 1863,
+   "span": 12
+  },
+  {
+   "w": "thousand",
+   "raw": "thousand",
+   "t": 62.555,
+   "f": 1877,
+   "span": 12
+  },
+  {
+   "w": "dollars",
+   "raw": "dollars.",
+   "t": 63.054,
+   "f": 1892,
+   "span": 12
+  }
+ ],
+ "beats": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "spans": [
+  [
+   0.0,
+   4.929,
+   "It starts as a black powder: graphite, the soft carbon everyone still calls lead."
+  ],
+  [
+   5.089,
+   10.054,
+   "Workers mix it with clay and water, and the clay decides how hard the pencil will write."
+  ],
+  [
+   10.214,
+   15.179,
+   "The paste squeezes out in long thin strands, like spaghetti, and gets cut to length."
+  ],
+  [
+   15.339,
+   19.982,
+   "Then the strands bake in a kiln at over eighteen hundred degrees until they turn hard."
+  ],
+  [
+   20.143,
+   24.571,
+   "A soak in hot oil is what makes them glide instead of scratch across the page."
+  ],
+  [
+   24.732,
+   30.125,
+   "Meanwhile, incense cedar is sliced into thin slats, each carved with ten shallow grooves."
+  ],
+  [
+   30.286,
+   33.643,
+   "One baked core is laid into every groove, ten in a row."
+  ],
+  [
+   33.804,
+   38.982,
+   "Glue, then a second slat on top: the pencil is a sandwich, not a drilled stick."
+  ],
+  [
+   39.143,
+   43.571,
+   "Saws slice the sandwich apart and mill each piece into a six-sided pencil."
+  ],
+  [
+   43.732,
+   47.768,
+   "Every pencil rolls through coat after coat of paint, six or seven in all."
+  ],
+  [
+   47.929,
+   52.714,
+   "A metal band called a ferrule crimps onto the end, and an eraser plugs into it."
+  ],
+  [
+   52.875,
+   56.518,
+   "That's how powder and wood become the most familiar tool on Earth."
+  ],
+  [
+   56.679,
+   63.5,
+   "In eighteen fifty-eight, Hyman Lipman patented the eraser tip, and later sold the patent for one hundred thousand dollars."
+  ]
+ ],
+ "duration": 62.95
+}

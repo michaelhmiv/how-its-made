@@ -1,0 +1,1403 @@
+{
+ "words": [
+  {
+   "w": "it",
+   "raw": "It",
+   "t": 0.0,
+   "f": 0,
+   "span": 0
+  },
+  {
+   "w": "starts",
+   "raw": "starts",
+   "t": 0.25,
+   "f": 8,
+   "span": 0
+  },
+  {
+   "w": "as",
+   "raw": "as",
+   "t": 0.778,
+   "f": 23,
+   "span": 0
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 1.028,
+   "f": 31,
+   "span": 0
+  },
+  {
+   "w": "slab",
+   "raw": "slab",
+   "t": 1.209,
+   "f": 36,
+   "span": 0
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 1.597,
+   "f": 48,
+   "span": 0
+  },
+  {
+   "w": "polybutadiene",
+   "raw": "polybutadiene,",
+   "t": 1.848,
+   "f": 55,
+   "span": 0
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 2.862,
+   "f": 86,
+   "span": 0
+  },
+  {
+   "w": "soft",
+   "raw": "soft,",
+   "t": 3.043,
+   "f": 91,
+   "span": 0
+  },
+  {
+   "w": "sticky",
+   "raw": "sticky",
+   "t": 3.431,
+   "f": 103,
+   "span": 0
+  },
+  {
+   "w": "rubber",
+   "raw": "rubber",
+   "t": 3.96,
+   "f": 119,
+   "span": 0
+  },
+  {
+   "w": "that",
+   "raw": "that",
+   "t": 4.487,
+   "f": 135,
+   "span": 0
+  },
+  {
+   "w": "barely",
+   "raw": "barely",
+   "t": 4.877,
+   "f": 146,
+   "span": 0
+  },
+  {
+   "w": "bounces",
+   "raw": "bounces",
+   "t": 5.404,
+   "f": 162,
+   "span": 0
+  },
+  {
+   "w": "at",
+   "raw": "at",
+   "t": 6.002,
+   "f": 180,
+   "span": 0
+  },
+  {
+   "w": "all",
+   "raw": "all.",
+   "t": 6.252,
+   "f": 188,
+   "span": 0
+  },
+  {
+   "w": "on",
+   "raw": "On",
+   "t": 6.732,
+   "f": 202,
+   "span": 1
+  },
+  {
+   "w": "giant",
+   "raw": "giant",
+   "t": 6.946,
+   "f": 208,
+   "span": 1
+  },
+  {
+   "w": "rollers",
+   "raw": "rollers,",
+   "t": 7.339,
+   "f": 220,
+   "span": 1
+  },
+  {
+   "w": "workers",
+   "raw": "workers",
+   "t": 7.851,
+   "f": 236,
+   "span": 1
+  },
+  {
+   "w": "knead",
+   "raw": "knead",
+   "t": 8.363,
+   "f": 251,
+   "span": 1
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 8.756,
+   "f": 263,
+   "span": 1
+  },
+  {
+   "w": "sulfur",
+   "raw": "sulfur,",
+   "t": 8.971,
+   "f": 269,
+   "span": 1
+  },
+  {
+   "w": "silica",
+   "raw": "silica,",
+   "t": 9.422,
+   "f": 283,
+   "span": 1
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 9.875,
+   "f": 296,
+   "span": 1
+  },
+  {
+   "w": "bright",
+   "raw": "bright",
+   "t": 10.149,
+   "f": 304,
+   "span": 1
+  },
+  {
+   "w": "colored",
+   "raw": "colored",
+   "t": 10.601,
+   "f": 318,
+   "span": 1
+  },
+  {
+   "w": "pigment",
+   "raw": "pigment.",
+   "t": 11.113,
+   "f": 333,
+   "span": 1
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 11.786,
+   "f": 354,
+   "span": 2
+  },
+  {
+   "w": "warm",
+   "raw": "warm",
+   "t": 12.04,
+   "f": 361,
+   "span": 2
+  },
+  {
+   "w": "sheet",
+   "raw": "sheet",
+   "t": 12.35,
+   "f": 370,
+   "span": 2
+  },
+  {
+   "w": "comes",
+   "raw": "comes",
+   "t": 12.715,
+   "f": 381,
+   "span": 2
+  },
+  {
+   "w": "off",
+   "raw": "off",
+   "t": 13.08,
+   "f": 392,
+   "span": 2
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 13.335,
+   "f": 400,
+   "span": 2
+  },
+  {
+   "w": "mill",
+   "raw": "mill",
+   "t": 13.589,
+   "f": 408,
+   "span": 2
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 13.899,
+   "f": 417,
+   "span": 2
+  },
+  {
+   "w": "gets",
+   "raw": "gets",
+   "t": 14.154,
+   "f": 425,
+   "span": 2
+  },
+  {
+   "w": "cut",
+   "raw": "cut",
+   "t": 14.463,
+   "f": 434,
+   "span": 2
+  },
+  {
+   "w": "into",
+   "raw": "into",
+   "t": 14.718,
+   "f": 442,
+   "span": 2
+  },
+  {
+   "w": "short",
+   "raw": "short,",
+   "t": 15.028,
+   "f": 451,
+   "span": 2
+  },
+  {
+   "w": "chunky",
+   "raw": "chunky",
+   "t": 15.393,
+   "f": 462,
+   "span": 2
+  },
+  {
+   "w": "slugs",
+   "raw": "slugs.",
+   "t": 15.813,
+   "f": 474,
+   "span": 2
+  },
+  {
+   "w": "each",
+   "raw": "Each",
+   "t": 16.339,
+   "f": 490,
+   "span": 3
+  },
+  {
+   "w": "slug",
+   "raw": "slug",
+   "t": 16.692,
+   "f": 501,
+   "span": 3
+  },
+  {
+   "w": "drops",
+   "raw": "drops",
+   "t": 17.044,
+   "f": 511,
+   "span": 3
+  },
+  {
+   "w": "into",
+   "raw": "into",
+   "t": 17.459,
+   "f": 524,
+   "span": 3
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 17.812,
+   "f": 534,
+   "span": 3
+  },
+  {
+   "w": "steel",
+   "raw": "steel",
+   "t": 17.975,
+   "f": 539,
+   "span": 3
+  },
+  {
+   "w": "mold",
+   "raw": "mold",
+   "t": 18.39,
+   "f": 552,
+   "span": 3
+  },
+  {
+   "w": "shaped",
+   "raw": "shaped",
+   "t": 18.743,
+   "f": 562,
+   "span": 3
+  },
+  {
+   "w": "like",
+   "raw": "like",
+   "t": 19.221,
+   "f": 577,
+   "span": 3
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 19.573,
+   "f": 587,
+   "span": 3
+  },
+  {
+   "w": "ball",
+   "raw": "ball.",
+   "t": 19.737,
+   "f": 592,
+   "span": 3
+  },
+  {
+   "w": "then",
+   "raw": "Then",
+   "t": 20.25,
+   "f": 607,
+   "span": 4
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 20.523,
+   "f": 616,
+   "span": 4
+  },
+  {
+   "w": "hydraulic",
+   "raw": "hydraulic",
+   "t": 20.65,
+   "f": 620,
+   "span": 4
+  },
+  {
+   "w": "press",
+   "raw": "press",
+   "t": 21.168,
+   "f": 635,
+   "span": 4
+  },
+  {
+   "w": "slams",
+   "raw": "slams",
+   "t": 21.49,
+   "f": 645,
+   "span": 4
+  },
+  {
+   "w": "shut",
+   "raw": "shut,",
+   "t": 21.812,
+   "f": 654,
+   "span": 4
+  },
+  {
+   "w": "squeezing",
+   "raw": "squeezing",
+   "t": 22.086,
+   "f": 663,
+   "span": 4
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 22.603,
+   "f": 678,
+   "span": 4
+  },
+  {
+   "w": "at",
+   "raw": "at",
+   "t": 22.779,
+   "f": 683,
+   "span": 4
+  },
+  {
+   "w": "three",
+   "raw": "three",
+   "t": 22.954,
+   "f": 689,
+   "span": 4
+  },
+  {
+   "w": "thousand",
+   "raw": "thousand",
+   "t": 23.277,
+   "f": 698,
+   "span": 4
+  },
+  {
+   "w": "five",
+   "raw": "five",
+   "t": 23.746,
+   "f": 712,
+   "span": 4
+  },
+  {
+   "w": "hundred",
+   "raw": "hundred",
+   "t": 24.019,
+   "f": 721,
+   "span": 4
+  },
+  {
+   "w": "pounds",
+   "raw": "pounds",
+   "t": 24.438,
+   "f": 733,
+   "span": 4
+  },
+  {
+   "w": "per",
+   "raw": "per",
+   "t": 24.81,
+   "f": 744,
+   "span": 4
+  },
+  {
+   "w": "square",
+   "raw": "square",
+   "t": 25.034,
+   "f": 751,
+   "span": 4
+  },
+  {
+   "w": "inch",
+   "raw": "inch.",
+   "t": 25.405,
+   "f": 762,
+   "span": 4
+  },
+  {
+   "w": "inside",
+   "raw": "Inside,",
+   "t": 25.839,
+   "f": 775,
+   "span": 5
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 26.24,
+   "f": 787,
+   "span": 5
+  },
+  {
+   "w": "mold",
+   "raw": "mold",
+   "t": 26.483,
+   "f": 794,
+   "span": 5
+  },
+  {
+   "w": "cooks",
+   "raw": "cooks",
+   "t": 26.779,
+   "f": 803,
+   "span": 5
+  },
+  {
+   "w": "at",
+   "raw": "at",
+   "t": 27.127,
+   "f": 814,
+   "span": 5
+  },
+  {
+   "w": "three",
+   "raw": "three",
+   "t": 27.317,
+   "f": 820,
+   "span": 5
+  },
+  {
+   "w": "hundred",
+   "raw": "hundred",
+   "t": 27.665,
+   "f": 830,
+   "span": 5
+  },
+  {
+   "w": "thirty",
+   "raw": "thirty",
+   "t": 28.12,
+   "f": 844,
+   "span": 5
+  },
+  {
+   "w": "degrees",
+   "raw": "degrees",
+   "t": 28.521,
+   "f": 856,
+   "span": 5
+  },
+  {
+   "w": "for",
+   "raw": "for",
+   "t": 28.974,
+   "f": 869,
+   "span": 5
+  },
+  {
+   "w": "fifteen",
+   "raw": "fifteen",
+   "t": 29.217,
+   "f": 877,
+   "span": 5
+  },
+  {
+   "w": "minutes",
+   "raw": "minutes.",
+   "t": 29.671,
+   "f": 890,
+   "span": 5
+  },
+  {
+   "w": "you",
+   "raw": "You",
+   "t": 30.286,
+   "f": 909,
+   "span": 6
+  },
+  {
+   "w": "see",
+   "raw": "see,",
+   "t": 30.52,
+   "f": 916,
+   "span": 6
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 30.754,
+   "f": 923,
+   "span": 6
+  },
+  {
+   "w": "heat",
+   "raw": "heat",
+   "t": 30.987,
+   "f": 930,
+   "span": 6
+  },
+  {
+   "w": "wakes",
+   "raw": "wakes",
+   "t": 31.271,
+   "f": 938,
+   "span": 6
+  },
+  {
+   "w": "up",
+   "raw": "up",
+   "t": 31.607,
+   "f": 948,
+   "span": 6
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 31.79,
+   "f": 954,
+   "span": 6
+  },
+  {
+   "w": "sulfur",
+   "raw": "sulfur,",
+   "t": 32.024,
+   "f": 961,
+   "span": 6
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 32.41,
+   "f": 972,
+   "span": 6
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 32.644,
+   "f": 979,
+   "span": 6
+  },
+  {
+   "w": "sulfur",
+   "raw": "sulfur",
+   "t": 32.878,
+   "f": 986,
+   "span": 6
+  },
+  {
+   "w": "ties",
+   "raw": "ties",
+   "t": 33.263,
+   "f": 998,
+   "span": 6
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 33.548,
+   "f": 1006,
+   "span": 6
+  },
+  {
+   "w": "rubbers",
+   "raw": "rubber's",
+   "t": 33.782,
+   "f": 1013,
+   "span": 6
+  },
+  {
+   "w": "long",
+   "raw": "long",
+   "t": 34.27,
+   "f": 1028,
+   "span": 6
+  },
+  {
+   "w": "chains",
+   "raw": "chains",
+   "t": 34.554,
+   "f": 1037,
+   "span": 6
+  },
+  {
+   "w": "together",
+   "raw": "together.",
+   "t": 34.941,
+   "f": 1048,
+   "span": 6
+  },
+  {
+   "w": "millions",
+   "raw": "Millions",
+   "t": 35.589,
+   "f": 1068,
+   "span": 7
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 36.159,
+   "f": 1085,
+   "span": 7
+  },
+  {
+   "w": "tiny",
+   "raw": "tiny",
+   "t": 36.373,
+   "f": 1091,
+   "span": 7
+  },
+  {
+   "w": "knots",
+   "raw": "knots",
+   "t": 36.705,
+   "f": 1101,
+   "span": 7
+  },
+  {
+   "w": "turn",
+   "raw": "turn",
+   "t": 37.097,
+   "f": 1113,
+   "span": 7
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 37.429,
+   "f": 1123,
+   "span": 7
+  },
+  {
+   "w": "whole",
+   "raw": "whole",
+   "t": 37.703,
+   "f": 1131,
+   "span": 7
+  },
+  {
+   "w": "ball",
+   "raw": "ball",
+   "t": 38.095,
+   "f": 1143,
+   "span": 7
+  },
+  {
+   "w": "into",
+   "raw": "into",
+   "t": 38.427,
+   "f": 1153,
+   "span": 7
+  },
+  {
+   "w": "one",
+   "raw": "one",
+   "t": 38.759,
+   "f": 1163,
+   "span": 7
+  },
+  {
+   "w": "giant",
+   "raw": "giant",
+   "t": 39.032,
+   "f": 1171,
+   "span": 7
+  },
+  {
+   "w": "spring",
+   "raw": "spring.",
+   "t": 39.424,
+   "f": 1183,
+   "span": 7
+  },
+  {
+   "w": "the",
+   "raw": "The",
+   "t": 40.036,
+   "f": 1201,
+   "span": 8
+  },
+  {
+   "w": "mold",
+   "raw": "mold",
+   "t": 40.297,
+   "f": 1209,
+   "span": 8
+  },
+  {
+   "w": "pops",
+   "raw": "pops",
+   "t": 40.615,
+   "f": 1218,
+   "span": 8
+  },
+  {
+   "w": "open",
+   "raw": "open,",
+   "t": 40.934,
+   "f": 1228,
+   "span": 8
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 41.252,
+   "f": 1238,
+   "span": 8
+  },
+  {
+   "w": "out",
+   "raw": "out",
+   "t": 41.513,
+   "f": 1245,
+   "span": 8
+  },
+  {
+   "w": "comes",
+   "raw": "comes",
+   "t": 41.775,
+   "f": 1253,
+   "span": 8
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 42.15,
+   "f": 1264,
+   "span": 8
+  },
+  {
+   "w": "ball",
+   "raw": "ball",
+   "t": 42.298,
+   "f": 1269,
+   "span": 8
+  },
+  {
+   "w": "wearing",
+   "raw": "wearing",
+   "t": 42.616,
+   "f": 1278,
+   "span": 8
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 43.104,
+   "f": 1293,
+   "span": 8
+  },
+  {
+   "w": "thin",
+   "raw": "thin",
+   "t": 43.253,
+   "f": 1298,
+   "span": 8
+  },
+  {
+   "w": "rubber",
+   "raw": "rubber",
+   "t": 43.571,
+   "f": 1307,
+   "span": 8
+  },
+  {
+   "w": "ring",
+   "raw": "ring,",
+   "t": 44.003,
+   "f": 1320,
+   "span": 8
+  },
+  {
+   "w": "like",
+   "raw": "like",
+   "t": 44.321,
+   "f": 1330,
+   "span": 8
+  },
+  {
+   "w": "saturn",
+   "raw": "Saturn.",
+   "t": 44.639,
+   "f": 1339,
+   "span": 8
+  },
+  {
+   "w": "workers",
+   "raw": "Workers",
+   "t": 45.232,
+   "f": 1357,
+   "span": 9
+  },
+  {
+   "w": "trim",
+   "raw": "trim",
+   "t": 45.663,
+   "f": 1370,
+   "span": 9
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 45.945,
+   "f": 1378,
+   "span": 9
+  },
+  {
+   "w": "ring",
+   "raw": "ring",
+   "t": 46.175,
+   "f": 1385,
+   "span": 9
+  },
+  {
+   "w": "away",
+   "raw": "away",
+   "t": 46.456,
+   "f": 1394,
+   "span": 9
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 46.737,
+   "f": 1402,
+   "span": 9
+  },
+  {
+   "w": "tumble",
+   "raw": "tumble",
+   "t": 46.968,
+   "f": 1409,
+   "span": 9
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 47.349,
+   "f": 1420,
+   "span": 9
+  },
+  {
+   "w": "balls",
+   "raw": "balls",
+   "t": 47.58,
+   "f": 1427,
+   "span": 9
+  },
+  {
+   "w": "in",
+   "raw": "in",
+   "t": 47.912,
+   "f": 1437,
+   "span": 9
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 48.092,
+   "f": 1443,
+   "span": 9
+  },
+  {
+   "w": "drum",
+   "raw": "drum",
+   "t": 48.222,
+   "f": 1447,
+   "span": 9
+  },
+  {
+   "w": "until",
+   "raw": "until",
+   "t": 48.504,
+   "f": 1455,
+   "span": 9
+  },
+  {
+   "w": "they",
+   "raw": "they",
+   "t": 48.834,
+   "f": 1465,
+   "span": 9
+  },
+  {
+   "w": "shine",
+   "raw": "shine.",
+   "t": 49.115,
+   "f": 1473,
+   "span": 9
+  },
+  {
+   "w": "drop",
+   "raw": "Drop",
+   "t": 49.607,
+   "f": 1488,
+   "span": 10
+  },
+  {
+   "w": "one",
+   "raw": "one,",
+   "t": 49.896,
+   "f": 1497,
+   "span": 10
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 50.133,
+   "f": 1504,
+   "span": 10
+  },
+  {
+   "w": "it",
+   "raw": "it",
+   "t": 50.37,
+   "f": 1511,
+   "span": 10
+  },
+  {
+   "w": "gives",
+   "raw": "gives",
+   "t": 50.555,
+   "f": 1517,
+   "span": 10
+  },
+  {
+   "w": "back",
+   "raw": "back",
+   "t": 50.896,
+   "f": 1527,
+   "span": 10
+  },
+  {
+   "w": "ninety",
+   "raw": "ninety",
+   "t": 51.184,
+   "f": 1536,
+   "span": 10
+  },
+  {
+   "w": "percent",
+   "raw": "percent",
+   "t": 51.576,
+   "f": 1547,
+   "span": 10
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 52.019,
+   "f": 1561,
+   "span": 10
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 52.204,
+   "f": 1566,
+   "span": 10
+  },
+  {
+   "w": "bounce",
+   "raw": "bounce,",
+   "t": 52.441,
+   "f": 1573,
+   "span": 10
+  },
+  {
+   "w": "again",
+   "raw": "again",
+   "t": 52.833,
+   "f": 1585,
+   "span": 10
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 53.173,
+   "f": 1595,
+   "span": 10
+  },
+  {
+   "w": "again",
+   "raw": "again.",
+   "t": 53.41,
+   "f": 1602,
+   "span": 10
+  },
+  {
+   "w": "thats",
+   "raw": "That's",
+   "t": 53.911,
+   "f": 1617,
+   "span": 11
+  },
+  {
+   "w": "how",
+   "raw": "how",
+   "t": 54.302,
+   "f": 1629,
+   "span": 11
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 54.538,
+   "f": 1636,
+   "span": 11
+  },
+  {
+   "w": "lump",
+   "raw": "lump",
+   "t": 54.671,
+   "f": 1640,
+   "span": 11
+  },
+  {
+   "w": "of",
+   "raw": "of",
+   "t": 54.96,
+   "f": 1649,
+   "span": 11
+  },
+  {
+   "w": "sticky",
+   "raw": "sticky",
+   "t": 55.145,
+   "f": 1654,
+   "span": 11
+  },
+  {
+   "w": "rubber",
+   "raw": "rubber",
+   "t": 55.536,
+   "f": 1666,
+   "span": 11
+  },
+  {
+   "w": "becomes",
+   "raw": "becomes",
+   "t": 55.926,
+   "f": 1678,
+   "span": 11
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 56.368,
+   "f": 1691,
+   "span": 11
+  },
+  {
+   "w": "bounciest",
+   "raw": "bounciest",
+   "t": 56.604,
+   "f": 1698,
+   "span": 11
+  },
+  {
+   "w": "toy",
+   "raw": "toy",
+   "t": 57.15,
+   "f": 1714,
+   "span": 11
+  },
+  {
+   "w": "on",
+   "raw": "on",
+   "t": 57.387,
+   "f": 1722,
+   "span": 11
+  },
+  {
+   "w": "earth",
+   "raw": "Earth.",
+   "t": 57.571,
+   "f": 1727,
+   "span": 11
+  },
+  {
+   "w": "in",
+   "raw": "In",
+   "t": 58.071,
+   "f": 1742,
+   "span": 12
+  },
+  {
+   "w": "nineteen",
+   "raw": "nineteen",
+   "t": 58.247,
+   "f": 1747,
+   "span": 12
+  },
+  {
+   "w": "sixtysix",
+   "raw": "sixty-six,",
+   "t": 58.716,
+   "f": 1761,
+   "span": 12
+  },
+  {
+   "w": "a",
+   "raw": "a",
+   "t": 59.234,
+   "f": 1777,
+   "span": 12
+  },
+  {
+   "w": "football",
+   "raw": "football",
+   "t": 59.361,
+   "f": 1781,
+   "span": 12
+  },
+  {
+   "w": "man",
+   "raw": "man",
+   "t": 59.829,
+   "f": 1795,
+   "span": 12
+  },
+  {
+   "w": "watched",
+   "raw": "watched",
+   "t": 60.054,
+   "f": 1802,
+   "span": 12
+  },
+  {
+   "w": "his",
+   "raw": "his",
+   "t": 60.474,
+   "f": 1814,
+   "span": 12
+  },
+  {
+   "w": "kids",
+   "raw": "kids",
+   "t": 60.699,
+   "f": 1821,
+   "span": 12
+  },
+  {
+   "w": "play",
+   "raw": "play",
+   "t": 60.972,
+   "f": 1829,
+   "span": 12
+  },
+  {
+   "w": "with",
+   "raw": "with",
+   "t": 61.246,
+   "f": 1837,
+   "span": 12
+  },
+  {
+   "w": "one",
+   "raw": "one,",
+   "t": 61.519,
+   "f": 1846,
+   "span": 12
+  },
+  {
+   "w": "and",
+   "raw": "and",
+   "t": 61.744,
+   "f": 1852,
+   "span": 12
+  },
+  {
+   "w": "named",
+   "raw": "named",
+   "t": 61.969,
+   "f": 1859,
+   "span": 12
+  },
+  {
+   "w": "his",
+   "raw": "his",
+   "t": 62.291,
+   "f": 1869,
+   "span": 12
+  },
+  {
+   "w": "championship",
+   "raw": "championship",
+   "t": 62.515,
+   "f": 1875,
+   "span": 12
+  },
+  {
+   "w": "the",
+   "raw": "the",
+   "t": 63.179,
+   "f": 1895,
+   "span": 12
+  },
+  {
+   "w": "super",
+   "raw": "Super",
+   "t": 63.404,
+   "f": 1902,
+   "span": 12
+  },
+  {
+   "w": "bowl",
+   "raw": "Bowl.",
+   "t": 63.727,
+   "f": 1912,
+   "span": 12
+  }
+ ],
+ "beats": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "spans": [
+  [
+   0.0,
+   6.571,
+   "It starts as a slab of polybutadiene, a soft, sticky rubber that barely bounces at all."
+  ],
+  [
+   6.732,
+   11.625,
+   "On giant rollers, workers knead in sulfur, silica, and bright colored pigment."
+  ],
+  [
+   11.786,
+   16.179,
+   "The warm sheet comes off the mill and gets cut into short, chunky slugs."
+  ],
+  [
+   16.339,
+   20.089,
+   "Each slug drops into a steel mold shaped like a ball."
+  ],
+  [
+   20.25,
+   25.679,
+   "Then a hydraulic press slams shut, squeezing it at three thousand five hundred pounds per square inch."
+  ],
+  [
+   25.839,
+   30.125,
+   "Inside, the mold cooks at three hundred thirty degrees for fifteen minutes."
+  ],
+  [
+   30.286,
+   35.429,
+   "You see, the heat wakes up the sulfur, and the sulfur ties the rubber's long chains together."
+  ],
+  [
+   35.589,
+   39.875,
+   "Millions of tiny knots turn the whole ball into one giant spring."
+  ],
+  [
+   40.036,
+   45.071,
+   "The mold pops open, and out comes a ball wearing a thin rubber ring, like Saturn."
+  ],
+  [
+   45.232,
+   49.446,
+   "Workers trim the ring away and tumble the balls in a drum until they shine."
+  ],
+  [
+   49.607,
+   53.75,
+   "Drop one, and it gives back ninety percent of the bounce, again and again."
+  ],
+  [
+   53.911,
+   57.911,
+   "That's how a lump of sticky rubber becomes the bounciest toy on Earth."
+  ],
+  [
+   58.071,
+   64.0,
+   "In nineteen sixty-six, a football man watched his kids play with one, and named his championship the Super Bowl."
+  ]
+ ],
+ "duration": 64.8
+}
